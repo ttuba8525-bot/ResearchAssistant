@@ -9,6 +9,8 @@ from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langgraph.graph import StateGraph, START, END
 from langgraph.graph.message import add_messages
 
+print("Groq Key:", os.getenv("GROQ_API_KEY"))
+print("Tavily Key:", os.getenv("TAVILY_API_KEY"))
 # -----------------------------
 # LLM
 # -----------------------------
