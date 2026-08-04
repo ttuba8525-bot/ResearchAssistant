@@ -56,7 +56,8 @@ def create_agent(system_prompt: str):
 def explorer_node(state: AgentState):
 
     search_results = search_tool.invoke(state["basic_problem"])
-
+    search_text = str(search_results)
+    search_text = search_text.replace("{", "{{").replace("}", "}}")
     system_prompt = f"""
 You are an expert Research Explorer.
 
