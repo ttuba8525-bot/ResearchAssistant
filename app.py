@@ -8,6 +8,8 @@ from langchain_core.messages import HumanMessage
 os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
 os.environ["TAVILY_API_KEY"] = st.secrets["TAVILY_API_KEY"]
 from graph import app
+st.write("Groq Key Exists:", "GROQ_API_KEY" in st.secrets)
+st.write("Tavily Key Exists:", "TAVILY_API_KEY" in st.secrets)
 # -------------------------------
 # LangGraph app should already be compiled
 # app = builder.compile()
