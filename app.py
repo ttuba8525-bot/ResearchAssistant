@@ -1,6 +1,7 @@
 import streamlit as st
 import os
 from langchain_core.messages import HumanMessage
+from graph import app
 
 # Set API Keys
 # (Replace with your own keys or use environment variables)
