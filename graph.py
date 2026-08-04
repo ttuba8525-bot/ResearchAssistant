@@ -39,6 +39,8 @@ class AgentState(TypedDict):
 # -----------------------------
 
 def create_agent(system_prompt: str):
+    # Escape any curly braces that may appear in the prompt
+    system_prompt = system_prompt.replace("{", "{{").replace("}", "}}")
 
     prompt = ChatPromptTemplate.from_messages(
         [
