@@ -5,8 +5,8 @@ from langchain_core.messages import HumanMessage
 
 # Set API Keys
 # (Replace with your own keys or use environment variables)
-os.environ["GROQ_API_KEY"] = "YOUR_GROQ_API_KEY"
-os.environ["TAVILY_API_KEY"] = "YOUR_TAVILY_API_KEY"
+os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
+os.environ["TAVILY_API_KEY"] = st.secrets["TAVILY_API_KEY"]
 from graph import app
 # -------------------------------
 # LangGraph app should already be compiled
